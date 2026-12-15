@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cryptool"
+version = "1.0.0"
+description = "cryptography-steganography tabel periodik"
+requires-python = ">=3.9"
+dependencies = ["typer"]
+
+[project.scripts]
+cryptool = "cryptool:app"
+
+[tool.setuptools]
+py-modules = ["cryptool"]
